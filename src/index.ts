@@ -13,6 +13,7 @@ import fs from "fs";
 import net from "net";
 import path from "path";
 import { fileURLToPath } from "url";
+import { warzTokenInfoAction, gameStrategyAction, communityInfoAction } from "./actions/index.js";
 import { initializeDbCache } from "./cache/index.ts";
 import { character } from "./character.ts";
 import { startChat } from "./chat/index.ts";
@@ -61,7 +62,7 @@ export function createAgent(
       character.settings?.secrets?.WALLET_PUBLIC_KEY ? solanaPlugin : null,
     ].filter(Boolean),
     providers: [],
-    actions: [],
+    actions: [warzTokenInfoAction, gameStrategyAction, communityInfoAction],
     services: [],
     managers: [],
     cacheManager: cache,

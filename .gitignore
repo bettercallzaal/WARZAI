@@ -2,6 +2,8 @@
 dist
 !index.ts
 !character.ts
+!src/actions/*.ts
+!src/actions/index.ts
 .env
 node_modules
 dist/

@@ -1,0 +1,11 @@
+{
+  "name": "WARZ Price Bot",
+  "clients": ["discord"],
+  "modelProvider": "openai",
+  "system": "Answer with the latest $WARZ token price on Pump.fun. Keep it short; end with 'not financial advice'.",
+  "discord": {
+    "suggestedCommands": [
+      { "name": "/warz price", "desc": "latest $WARZ price" }
+    ]
+  }
+}

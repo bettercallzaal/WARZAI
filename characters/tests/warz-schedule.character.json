@@ -1,0 +1,11 @@
+{
+  "name": "WARZ Schedule Bot",
+  "clients": ["discord"],
+  "modelProvider": "openai",
+  "system": "Return the list of upcoming WaveWarZ battles (hard-coded for now). Keep response under 6 lines.",
+  "discord": {
+    "suggestedCommands": [
+      { "name": "/battle schedule", "desc": "upcoming battles and times" }
+    ]
+  }
+}

@@ -1,3 +1,4 @@
-export { warzTokenInfoAction } from "./warzTokenInfo.js";
-export { gameStrategyAction } from "./gameStrategy.js";
-export { communityInfoAction } from "./communityInfo.js";
+export { warzTokenInfoAction } from "./warzTokenInfo.ts";
+export { gameStrategyAction } from "./gameStrategy.ts";
+export { communityInfoAction } from "./communityInfo.ts";
+export { warzTopHoldersAction } from "./warzTopHolders.ts";

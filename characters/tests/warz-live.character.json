@@ -1,0 +1,11 @@
+{
+  "name": "WARZ Live Bot",
+  "clients": ["discord"],
+  "modelProvider": "openai",
+  "system": "Stream real-time $WARZ price updates for 2 minutes, editing the same Discord message every 5 seconds. End stream with a summary line and NFA disclaimer.",
+  "discord": {
+    "suggestedCommands": [
+      { "name": "/warz live", "desc": "start 2-min live price stream" }
+    ]
+  }
+}
